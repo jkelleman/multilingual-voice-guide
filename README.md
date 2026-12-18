@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="Multilingual Voice Guide banner: speech bubbles saying hello in five languages" width="100%"></p>
+<p align="center"><img src="assets/card.gif" alt="One support voice in five languages. Keeps an AI support agent sounding like itself in every language, and short enough to say aloud. Animation: Five language bars race to a 10-second line; pt-BR runs past it and turns gray." width="100%"></p>
 
 # Multilingual Voice Guide: Voice and Tone Localization for Conversational AI
 
